@@ -1,5 +1,3 @@
-# Partial Differential Equations (PDE) solvers library
-
 To get library usage examples - check unit tests of Solvers classes:
 
 ### Parabolic equation type
